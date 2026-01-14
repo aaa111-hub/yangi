@@ -1,0 +1,300 @@
+.container{
+background-color: rgb(18, 18, 27);
+width: 1500px;
+height: 800px;
+}
+.h1{
+    color: rgb(156, 138, 166);
+    margin-top: 10px;
+    margin-left: 250px;
+}
+.mening{
+    color: white;
+}
+.mishka{
+    margin-top: 100px;
+    text-align: center;
+}
+.mishk{
+    text-align: center;
+}
+.button{
+    background-color:rgb(18, 18, 27); 
+    color: white;
+    border: solid pink 3px;
+    border-radius: 5px;
+    height: 30px;
+    transition: 1s;
+
+}
+.button_2{
+    background-color:rgb(18, 18, 27); 
+    color:rgb(18, 18, 27) ;
+  background-color: pink;
+    border-radius: 5px;
+    height: 30px;
+
+}
+.futbol{
+margin-left: 660px;
+}
+.aziz{
+    width: 300px;
+    height: 400px;
+    border-radius: 10px;
+    margin-left: 590px;
+    margin-top: 40px;
+}
+
+.button:hover{
+    background-color: pink;
+}
+.container_2{
+    background-color: rgb(18, 18, 27); ;
+}
+.sumka{
+    text-align: center;
+    color: pink;
+}
+.yozish{
+    width: 300px;
+    height: 300px;
+    border-radius: 20px;
+    margin-left: 200px;
+}
+.birinchidiv{
+    background-color: rgb(36, 35, 45);
+    width: 100px;
+    height: 80px;
+    border-radius: 5px;
+}
+.ikkinchidiv{
+    background-color: rgb(36, 35, 45);
+    width: 100px;
+    height: 80px;
+    border-radius: 5px;
+}
+.uchinchidiv{
+    background-color: rgb(36, 35, 45);
+    width: 100px;
+    height: 80px;
+    border-radius: 5px;
+}
+.uchdivniorab{
+    display: flex;
+    gap: 10px;
+}
+.tashqari{
+    display: flex;
+    gap: 100px;
+}
+.adyol{
+    color: white;
+    justify-content: center;
+    text-align: center;
+}
+.korpa{
+    color: white;
+    justify-content: center;
+    text-align: center;
+}
+.yastu{
+    color: white;
+    justify-content: center;
+    text-align: center;
+}
+.box1{
+    margin-top: 4px;
+    justify-content: center;
+    margin-left: 24px;
+
+}
+.rang{
+    color: white;
+}
+.button_3{
+    background-color:rgb(18, 18, 27); 
+    color: white;
+    border: solid pink 3px;
+    border-radius: 5px;
+    height: 30px;
+    transition: 1s;
+
+}
+.button_3:hover{
+    background-color: pink;
+}
+.container_5{
+    background-color: 1500px;
+    height: 800px;
+    background-color:rgb(18, 18, 27);  
+}
+.telegram{
+    display: flex;
+}
+.box6{
+    background-color:rgb(51, 51, 61); 
+    width: 90px;
+    height: 60px;
+}
+
+header{
+    display: flex;
+}
+.navbar{
+    background-color:rgb(18, 18, 27);  ;
+    width: 1500px;
+    height: 800px;
+    display: flex;
+    gap: 100px;
+}
+.ustoz{
+    margin-top: 400px;
+    margin-left: 500px;
+    border-radius: 30px;
+}
+.dunyo{
+    margin-top: 400px;
+    border-radius: 30px;
+
+}
+.container_lakshery{
+   
+    background-color:rgb(18, 18, 27);  ;
+    width: 1500px;
+    height: 1600px;
+}
+.class{
+    border-radius: 10px;
+    border: solid 2px pink;
+}
+.muzika{
+     border-radius: 10px;
+    border: solid 2px pink;
+}
+.maymun{
+    display: flex;
+    gap: 50px;
+    margin-left: 450px;
+}
+.maxmud{
+       border-radius: 10px;
+    border: solid 2px pink;
+}
+.Mars{
+    color: pink;
+    text-align: center;
+}
+.taqma{
+    color: white;
+    text-align: center;
+
+}
+.footer{
+    background-color:rgb(18, 18, 27);  ; ;
+    width: 1500px;
+    height: 800px;
+}
+
+.cantainer_11{
+    background-color:rgb(18, 18, 27);  ; ; ;
+    width: 1500px;
+    height: 900px;
+}
+.clavet{
+    width: 10px;
+    background-color: blue;
+}
+.yotto{
+    width: 1540px;
+    height: 800px;
+    background-color: rgb(18, 18, 27);  ; ; ;;
+    
+}
+
+.engilish{
+        background-color:rgb(18, 18, 27);  ; ; ;
+    width: 1500px;
+    height: 800px
+}
+.orab{
+    display: flex;
+    gap: 60px;
+    
+}
+
+
+
+
+.orbit{
+           background-color:rgb(18, 18, 27);  ; ; ;
+    width: 1500px;
+    height: 700px ;
+    
+}
+.yana{
+  gap: 90px ;
+    
+}
+.birinchi{
+background-color: rgb(22, 28, 32);
+    width: 300px;
+    height: 170px;
+    border-radius: 14px;
+    gap: 10000px;
+}
+
+.ikkinchi{
+    background-color: rgb(22, 28, 32);
+    width: 300px;
+    height: 170px;
+    border-radius: 14px;
+    margin-top: 10px;
+}
+
+.uchinchi{
+    background-color: rgb(22, 28, 32);
+    width: 300px;
+    height: 170px;
+    border-radius: 14px;
+    margin-top: 10px;
+    margin-right: 200px;
+}
+.uchtadiv{
+    gap: 30px;
+    margin-left: 400px;
+    margin-top: 90px;
+  
+ 
+}
+.eng{
+    gap: 400px;
+}
+.input{
+    background-color:rgb(18, 18, 27);  ; ; ; ;
+    width: 90px;
+    height: 30px;
+}
+.orab{
+    display: flex;
+}
+.tortinchi{
+        background-color: rgb(22, 28, 32);
+    width: 300px;
+    height: 170px;
+    border-radius: 14px;
+    margin-top: 10px;
+    margin-right: 200px;
+}
+.engkatta{
+    display: flex;
+}
+.uchtadi{
+    display: flex;
+    gap: 50px;
+    margin-left: 370px;
+}
+.box{
+    margin-top: 40px;
+    margin-left: 590px;
+}
